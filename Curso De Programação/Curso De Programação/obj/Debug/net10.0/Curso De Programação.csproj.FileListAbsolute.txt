@@ -1,0 +1,14 @@
+C:\Users\Aluno\source\repos\Curso De Programação\Curso De Programação\bin\Debug\net10.0\Curso De Programação.exe
+C:\Users\Aluno\source\repos\Curso De Programação\Curso De Programação\bin\Debug\net10.0\Curso De Programação.deps.json
+C:\Users\Aluno\source\repos\Curso De Programação\Curso De Programação\bin\Debug\net10.0\Curso De Programação.runtimeconfig.json
+C:\Users\Aluno\source\repos\Curso De Programação\Curso De Programação\bin\Debug\net10.0\Curso De Programação.dll
+C:\Users\Aluno\source\repos\Curso De Programação\Curso De Programação\bin\Debug\net10.0\Curso De Programação.pdb
+C:\Users\Aluno\source\repos\Curso De Programação\Curso De Programação\obj\Debug\net10.0\Curso De Programação.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Aluno\source\repos\Curso De Programação\Curso De Programação\obj\Debug\net10.0\Curso De Programação.AssemblyInfoInputs.cache
+C:\Users\Aluno\source\repos\Curso De Programação\Curso De Programação\obj\Debug\net10.0\Curso De Programação.AssemblyInfo.cs
+C:\Users\Aluno\source\repos\Curso De Programação\Curso De Programação\obj\Debug\net10.0\Curso De Programação.csproj.CoreCompileInputs.cache
+C:\Users\Aluno\source\repos\Curso De Programação\Curso De Programação\obj\Debug\net10.0\Curso De Programação.dll
+C:\Users\Aluno\source\repos\Curso De Programação\Curso De Programação\obj\Debug\net10.0\refint\Curso De Programação.dll
+C:\Users\Aluno\source\repos\Curso De Programação\Curso De Programação\obj\Debug\net10.0\Curso De Programação.pdb
+C:\Users\Aluno\source\repos\Curso De Programação\Curso De Programação\obj\Debug\net10.0\Curso De Programação.genruntimeconfig.cache
+C:\Users\Aluno\source\repos\Curso De Programação\Curso De Programação\obj\Debug\net10.0\ref\Curso De Programação.dll
